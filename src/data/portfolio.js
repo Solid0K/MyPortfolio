@@ -15,7 +15,7 @@ export const about = [
 export const skills = [
   {
     category: 'Languages',
-    items: ['Java', 'SQL', 'JavaScript'],
+    items: ['Java', 'SQL', 'C++'],
   },
   {
     category: 'Backend',
@@ -50,7 +50,7 @@ export const projects = [
     name:        'Proxy Cache Server',
     repo:        'https://github.com/Solid0K/ProxyCacheServer',
     description: 'A caching proxy server implementation that reduces redundant requests and improves response times through intelligent caching strategies.',
-    tech:        ['Java', 'Spring Boot', 'Redis'],
+    tech:        ['Java', 'Spring Boot'],
   },
   {
     id:          'quiz',
